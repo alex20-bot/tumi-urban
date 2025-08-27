@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tumi Urban - Contacto</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Header dorado */
+        header h1 {
+            color: #FFD700; /* dorado */
+            letter-spacing: 2px;
+        }
+        header p {
+            color: #ccc;
+        }
+
+        /* Logo con efecto dorado al hover */
+        header img {
+            width: 120px;
+            margin-bottom: 10px;
+            transition: 0.3s, filter 0.3s;
+        }
+        header img:hover {
+            filter: drop-shadow(0 0 8px #FFD700) drop-shadow(0 0 15px #FFD700);
+        }
+
+        /* Navegación dorada al hover */
+        nav a {
+            margin: 0 20px;
+            padding: 15px 0;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            transition: 0.3s, text-shadow 0.3s;
+        }
+        nav a:hover {
+            color: #FFD700;
+            text-shadow: 0 0 5px #FFD700;
+        }
+
+        /* Secciones doradas */
+        .section h2 {
+            color: #FFD700;
+            text-shadow: 0 0 5px #FFD700;
+        }
+
+        /* Botones dorados con efecto brillo */
+        .btn-dorado {
+            background: #000;
+            color: #FFD700;
+            border: 2px solid #FFD700;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s, box-shadow 0.3s;
+        }
+        .btn-dorado:hover {
+            background: #FFD700;
+            color: #000;
+            box-shadow: 0 0 15px #FFD700, 0 0 30px #FFD700;
+        }
+
+        /* Centrado de botones */
+        .contact-buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .contact-buttons a {
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Inputs del formulario */
+        form input, form textarea {
+            background: #222;
+            color: #fff;
+            border-radius: 5px;
+            border: none;
+            padding: 12px;
+            margin: 10px 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #aaa;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+  <img src="img/logo-dorado.png" alt="Tumi Urban Logo">
+  <h1>Tumi Urban</h1>
+  <p>Ropa urbana con identidad</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="section">
+    <h2>Contáctanos</h2>
+    <p style="text-align:center; max-width:600px; margin:20px auto;">
+        ¿Tienes dudas o quieres hacer un pedido? Escríbenos y te responderemos lo antes posible.
+        También puedes contactarnos directamente por <strong>WhatsApp</strong> o <strong>Instagram</strong>.
+    </p>
+
+    <form id="contactForm">
+        <input type="text" name="nombre" id="nombre" placeholder="Tu nombre" required>
+        <textarea name="mensaje" id="mensaje" rows="5" placeholder="Tu mensaje" required></textarea>
+        <button type="submit" class="btn-dorado">Enviar por WhatsApp</button>
+    </form>
+
+    <div class="contact-buttons">
+        <p>O contáctanos por Instagram:</p>
+        <a href="https://www.instagram.com/TU_USUARIO/" target="_blank">
+            <button class="btn-dorado">Instagram</button>
+        </a>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Tumi Urban. Todos los derechos reservados.
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const nombre = document.getElementById('nombre').value;
+    const email = document.getElementById('email').value;
+    const mensaje = document.getElementById('mensaje').value;
+
+    // Cambia el número por el tuyo, formato internacional sin "+" ni guiones
+    const numeroWhatsApp = "51912345678"; 
+
+    const texto = `Hola, soy ${nombre} (${email}).\nMensaje: ${mensaje}`;
+    const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(texto)}`;
+
+    window.open(url, '_blank');
+});
+</script>
+
+</body>
+</html>

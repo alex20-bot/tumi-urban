@@ -1,0 +1,125 @@
+/* Estilo global */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+}
+header h1 {
+  color: #FFD700;
+  letter-spacing: 2px;
+}
+header p {
+  color: #ccc;
+}
+header img {
+  width: 120px;
+  margin-bottom: 10px;
+  transition: 0.3s, filter 0.3s;
+}
+header img:hover {
+  filter: drop-shadow(0 0 8px #FFD700) drop-shadow(0 0 15px #FFD700);
+}
+
+/* Navegación */
+nav {
+  text-align: center;
+  background: #111;
+  padding: 10px 0;
+}
+nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s, text-shadow 0.3s;
+}
+nav a:hover {
+  color: #FFD700;
+  text-shadow: 0 0 5px #FFD700;
+}
+
+/* Secciones */
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.section h2 {
+  color: #FFD700;
+  text-shadow: 0 0 5px #FFD700;
+}
+
+/* Botones dorados */
+.btn-dorado {
+  background: #000;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s, box-shadow 0.3s;
+}
+.btn-dorado:hover {
+  background: #FFD700;
+  color: #000;
+  box-shadow: 0 0 15px #FFD700, 0 0 30px #FFD700;
+}
+
+/* Catálogo */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+.producto {
+  background: #111;
+  border: 2px solid #FFD700;
+  border-radius: 10px;
+  padding: 15px;
+  transition: 0.3s, transform 0.3s;
+}
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #FFD700;
+}
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+.producto h3 {
+  color: #FFD700;
+}
+
+/* Formulario */
+form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+form input, form textarea {
+  background: #222;
+  color: #fff;
+  border-radius: 5px;
+  border: none;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #aaa;
+  margin-top: 40px;
+}
